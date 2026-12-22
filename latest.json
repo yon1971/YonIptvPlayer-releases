@@ -1,15 +1,15 @@
 {
   "android": {
-    "version": "1.3.1",
-    "code": 27,
+    "version": "1.3.2",
+    "code": 28,
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer-Android.apk",
-    "notes": "Fixes the picture missing (sound only) after switching to another app and back.",
-    "notes_he": "תיקון: אחרי מעבר לאפליקציה אחרת וחזרה, התמונה חסרה ורק הקול נשמע."
+    "notes": "Floating window: keep watching in a small window over other apps. Also fixes the missing picture after switching apps.",
+    "notes_he": "חלון צף: אפשר להמשיך לצפות בחלון קטן מעל אפליקציות אחרות. וגם תיקון התמונה החסרה אחרי מעבר בין אפליקציות."
   },
   "windows": {
-    "version": "1.3.0",
+    "version": "1.3.1",
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer.exe",
-    "notes": "Movies & series, show search, reminders, continue watching, audio language and in-app updates.",
-    "notes_he": "סרטים וסדרות, חיפוש תוכניות, תזכורות, המשך צפייה, בחירת שפת שמע ועדכונים מתוך האפליקציה."
+    "notes": "Floating window: a small picture that stays on top of other windows (button or P key).",
+    "notes_he": "חלון צף: תמונה קטנה שנשארת מעל חלונות אחרים (כפתור או מקש P)."
   }
 }
