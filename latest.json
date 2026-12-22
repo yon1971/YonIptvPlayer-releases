@@ -1,15 +1,15 @@
 {
   "android": {
-    "version": "1.3.4",
-    "code": 30,
+    "version": "1.3.5",
+    "code": 31,
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer-Android.apk",
-    "notes": "Fixes the \"can't open a second channel\" message showing while the small picture plays.",
-    "notes_he": "תיקון: ההודעה \"לא ניתן לפתוח ערוץ שני\" הופיעה גם כשהתמונה הקטנה פעלה."
+    "notes": "The channel list for the small picture no longer closes by itself while you scroll it.",
+    "notes_he": "רשימת הערוצים לתמונה הקטנה כבר לא נסגרת לבד בזמן הגלילה."
   },
   "windows": {
-    "version": "1.3.3",
+    "version": "1.3.4",
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer.exe",
-    "notes": "Fixes the \"can't open a second channel\" message showing while the small picture plays.",
-    "notes_he": "תיקון: ההודעה \"לא ניתן לפתוח ערוץ שני\" הופיעה גם כשהתמונה הקטנה פעלה."
+    "notes": "The channel list for the small picture no longer closes by itself while you scroll it.",
+    "notes_he": "רשימת הערוצים לתמונה הקטנה כבר לא נסגרת לבד בזמן הגלילה."
   }
 }
