@@ -1,10 +1,10 @@
 {
   "android": {
-    "version": "1.3.0",
-    "code": 26,
+    "version": "1.3.1",
+    "code": 27,
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer-Android.apk",
-    "notes": "Movies & series, show search, reminders, continue watching, audio language and in-app updates.",
-    "notes_he": "סרטים וסדרות, חיפוש תוכניות, תזכורות, המשך צפייה, בחירת שפת שמע ועדכונים מתוך האפליקציה."
+    "notes": "Fixes the picture missing (sound only) after switching to another app and back.",
+    "notes_he": "תיקון: אחרי מעבר לאפליקציה אחרת וחזרה, התמונה חסרה ורק הקול נשמע."
   },
   "windows": {
     "version": "1.3.0",
