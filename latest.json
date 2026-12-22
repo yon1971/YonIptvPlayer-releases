@@ -1,0 +1,15 @@
+{
+  "android": {
+    "version": "1.3.0",
+    "code": 26,
+    "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer-Android.apk",
+    "notes": "Movies & series, show search, reminders, continue watching, audio language and in-app updates.",
+    "notes_he": "סרטים וסדרות, חיפוש תוכניות, תזכורות, המשך צפייה, בחירת שפת שמע ועדכונים מתוך האפליקציה."
+  },
+  "windows": {
+    "version": "1.3.0",
+    "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer.exe",
+    "notes": "Movies & series, show search, reminders, continue watching, audio language and in-app updates.",
+    "notes_he": "סרטים וסדרות, חיפוש תוכניות, תזכורות, המשך צפייה, בחירת שפת שמע ועדכונים מתוך האפליקציה."
+  }
+}
