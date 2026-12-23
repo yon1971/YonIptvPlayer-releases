@@ -1,15 +1,15 @@
 {
   "android": {
-    "version": "1.4.2",
-    "code": 34,
+    "version": "1.5.0",
+    "code": 36,
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer-Android.apk",
-    "notes": "Settings are now sorted into categories, so each one is easier to find. Also includes the 14 new languages.",
-    "notes_he": "ההגדרות מסודרות עכשיו לפי קטגוריות, וקל יותר למצוא כל הגדרה. כולל גם את 14 השפות החדשות."
+    "notes": "Record channels: press Record while watching, or ● REC next to a coming show in the TV guide. Recording goes on when the app is minimized or closed. Also new: a Help page on the home screen.",
+    "notes_he": "הקלטת ערוצים: כפתור הקלטה בנגן, או ● REC ליד תוכנית במדריך. ההקלטה ממשיכה גם כשהאפליקציה ממוזערת או סגורה. חדש גם: דף עזרה במסך הבית."
   },
   "windows": {
-    "version": "1.4.2",
+    "version": "1.5.0",
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer.exe",
-    "notes": "Settings are now sorted into categories, so each one is easier to find. Also includes the 14 new languages.",
-    "notes_he": "ההגדרות מסודרות עכשיו לפי קטגוריות, וקל יותר למצוא כל הגדרה. כולל גם את 14 השפות החדשות."
+    "notes": "Record channels: press Record while watching, or ● REC next to a coming show in the TV guide. Recording goes on when the app is minimized or closed. Also new: a Help page on the home screen.",
+    "notes_he": "הקלטת ערוצים: כפתור הקלטה בנגן, או ● REC ליד תוכנית במדריך. ההקלטה ממשיכה גם כשהאפליקציה ממוזערת או סגורה. חדש גם: דף עזרה במסך הבית."
   }
 }
