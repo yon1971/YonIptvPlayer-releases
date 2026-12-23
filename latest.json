@@ -1,15 +1,15 @@
 {
   "android": {
-    "version": "1.3.5",
-    "code": 31,
+    "version": "1.3.6",
+    "code": 32,
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer-Android.apk",
-    "notes": "The channel list for the small picture no longer closes by itself while you scroll it.",
-    "notes_he": "רשימת הערוצים לתמונה הקטנה כבר לא נסגרת לבד בזמן הגלילה."
+    "notes": "Going back in a live program keeps the whole program on the time bar, and you can go back to its beginning.",
+    "notes_he": "חזרה אחורה בשידור חי: הסרגל מציג את כל התוכנית מההתחלה עד הסוף, ואפשר לחזור עד תחילת התוכנית."
   },
   "windows": {
-    "version": "1.3.4",
+    "version": "1.3.5",
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer.exe",
-    "notes": "The channel list for the small picture no longer closes by itself while you scroll it.",
-    "notes_he": "רשימת הערוצים לתמונה הקטנה כבר לא נסגרת לבד בזמן הגלילה."
+    "notes": "Going back in a live program keeps the whole program on the time bar, and you can go back to its beginning.",
+    "notes_he": "חזרה אחורה בשידור חי: הסרגל מציג את כל התוכנית מההתחלה עד הסוף, ואפשר לחזור עד תחילת התוכנית."
   }
 }
