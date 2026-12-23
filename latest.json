@@ -1,15 +1,15 @@
 {
   "android": {
-    "version": "1.3.6",
-    "code": 32,
+    "version": "1.4.1",
+    "code": 33,
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer-Android.apk",
-    "notes": "Going back in a live program keeps the whole program on the time bar, and you can go back to its beginning.",
-    "notes_he": "חזרה אחורה בשידור חי: הסרגל מציג את כל התוכנית מההתחלה עד הסוף, ואפשר לחזור עד תחילת התוכנית."
+    "notes": "14 new languages, including Arabic, Russian, French and Spanish. Choose one from the language menu in Settings.",
+    "notes_he": "14 שפות חדשות, ביניהן ערבית, רוסית, צרפתית וספרדית. בוחרים שפה מתפריט השפות בהגדרות."
   },
   "windows": {
-    "version": "1.3.5",
+    "version": "1.4.1",
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer.exe",
-    "notes": "Going back in a live program keeps the whole program on the time bar, and you can go back to its beginning.",
-    "notes_he": "חזרה אחורה בשידור חי: הסרגל מציג את כל התוכנית מההתחלה עד הסוף, ואפשר לחזור עד תחילת התוכנית."
+    "notes": "14 new languages, including Arabic, Russian, French and Spanish. Choose one from the language menu in Settings.",
+    "notes_he": "14 שפות חדשות, ביניהן ערבית, רוסית, צרפתית וספרדית. בוחרים שפה מתפריט השפות בהגדרות."
   }
 }
