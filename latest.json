@@ -1,15 +1,15 @@
 {
   "android": {
-    "version": "1.4.1",
-    "code": 33,
+    "version": "1.4.2",
+    "code": 34,
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer-Android.apk",
-    "notes": "14 new languages, including Arabic, Russian, French and Spanish. Choose one from the language menu in Settings.",
-    "notes_he": "14 שפות חדשות, ביניהן ערבית, רוסית, צרפתית וספרדית. בוחרים שפה מתפריט השפות בהגדרות."
+    "notes": "Settings are now sorted into categories, so each one is easier to find. Also includes the 14 new languages.",
+    "notes_he": "ההגדרות מסודרות עכשיו לפי קטגוריות, וקל יותר למצוא כל הגדרה. כולל גם את 14 השפות החדשות."
   },
   "windows": {
-    "version": "1.4.1",
+    "version": "1.4.2",
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer.exe",
-    "notes": "14 new languages, including Arabic, Russian, French and Spanish. Choose one from the language menu in Settings.",
-    "notes_he": "14 שפות חדשות, ביניהן ערבית, רוסית, צרפתית וספרדית. בוחרים שפה מתפריט השפות בהגדרות."
+    "notes": "Settings are now sorted into categories, so each one is easier to find. Also includes the 14 new languages.",
+    "notes_he": "ההגדרות מסודרות עכשיו לפי קטגוריות, וקל יותר למצוא כל הגדרה. כולל גם את 14 השפות החדשות."
   }
 }
