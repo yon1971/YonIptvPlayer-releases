@@ -1,10 +1,10 @@
 {
   "android": {
-    "version": "1.7.0",
-    "code": 38,
+    "version": "1.7.1",
+    "code": 39,
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer-Android.apk",
-    "notes": "Kids profile: in Settings, choose a PIN and the channels you approve, and only those show until the PIN is entered. Also new: a sleep timer that stops playing after 30, 60 or 90 minutes.",
-    "notes_he": "פרופיל ילדים: בהגדרות בוחרים קוד ואת הערוצים המאושרים, ורק הם מוצגים עד שמזינים את הקוד. חדש גם: טיימר שינה שעוצר את הניגון אחרי 30, 60 או 90 דקות."
+    "notes": "Aimed at TVs that freeze: the app now fully stops the video and frees the video decoder when you change channels or leave. New in Settings, under Playback: Safe video mode, for a TV that still freezes.",
+    "notes_he": "שיפור לטלוויזיות שנתקעות: האפליקציה עוצרת עכשיו את הווידאו לגמרי ומשחררת את מפענח הווידאו בהחלפת ערוץ וביציאה. חדש בהגדרות, תחת ניגון: מצב וידאו בטוח, לטלוויזיה שעדיין נתקעת."
   },
   "windows": {
     "version": "1.7.0",
