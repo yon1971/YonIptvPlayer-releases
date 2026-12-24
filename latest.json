@@ -7,9 +7,9 @@
     "notes_he": "שיפור לטלוויזיות שנתקעות: האפליקציה עוצרת עכשיו את הווידאו לגמרי ומשחררת את מפענח הווידאו בהחלפת ערוץ וביציאה. חדש בהגדרות, תחת ניגון: מצב וידאו בטוח, לטלוויזיה שעדיין נתקעת."
   },
   "windows": {
-    "version": "1.7.0",
+    "version": "1.7.1",
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer.exe",
-    "notes": "Kids profile: in Settings, choose a PIN and the channels you approve, and only those show until the PIN is entered. Also new: a sleep timer that stops playing after 30, 60 or 90 minutes.",
-    "notes_he": "פרופיל ילדים: בהגדרות בוחרים קוד ואת הערוצים המאושרים, ורק הם מוצגים עד שמזינים את הקוד. חדש גם: טיימר שינה שעוצר את הניגון אחרי 30, 60 או 90 דקות."
+    "notes": "Aimed at freezes: changing channels and closing the video no longer hold up the window. New in Settings, under Playback: Safe video mode, for a computer that freezes while watching.",
+    "notes_he": "שיפור למניעת תקיעות: החלפת ערוץ וסגירת הווידאו כבר לא מעכבות את החלון. חדש בהגדרות, תחת ניגון: מצב וידאו בטוח, למחשב שנתקע בזמן צפייה."
   }
 }
