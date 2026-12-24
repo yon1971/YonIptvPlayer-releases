@@ -1,15 +1,15 @@
 {
   "android": {
-    "version": "1.5.0",
-    "code": 36,
+    "version": "1.7.0",
+    "code": 38,
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer-Android.apk",
-    "notes": "Record channels: press Record while watching, or ● REC next to a coming show in the TV guide. Recording goes on when the app is minimized or closed. Also new: a Help page on the home screen.",
-    "notes_he": "הקלטת ערוצים: כפתור הקלטה בנגן, או ● REC ליד תוכנית במדריך. ההקלטה ממשיכה גם כשהאפליקציה ממוזערת או סגורה. חדש גם: דף עזרה במסך הבית."
+    "notes": "Kids profile: in Settings, choose a PIN and the channels you approve, and only those show until the PIN is entered. Also new: a sleep timer that stops playing after 30, 60 or 90 minutes.",
+    "notes_he": "פרופיל ילדים: בהגדרות בוחרים קוד ואת הערוצים המאושרים, ורק הם מוצגים עד שמזינים את הקוד. חדש גם: טיימר שינה שעוצר את הניגון אחרי 30, 60 או 90 דקות."
   },
   "windows": {
-    "version": "1.5.0",
+    "version": "1.7.0",
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer.exe",
-    "notes": "Record channels: press Record while watching, or ● REC next to a coming show in the TV guide. Recording goes on when the app is minimized or closed. Also new: a Help page on the home screen.",
-    "notes_he": "הקלטת ערוצים: כפתור הקלטה בנגן, או ● REC ליד תוכנית במדריך. ההקלטה ממשיכה גם כשהאפליקציה ממוזערת או סגורה. חדש גם: דף עזרה במסך הבית."
+    "notes": "Kids profile: in Settings, choose a PIN and the channels you approve, and only those show until the PIN is entered. Also new: a sleep timer that stops playing after 30, 60 or 90 minutes.",
+    "notes_he": "פרופיל ילדים: בהגדרות בוחרים קוד ואת הערוצים המאושרים, ורק הם מוצגים עד שמזינים את הקוד. חדש גם: טיימר שינה שעוצר את הניגון אחרי 30, 60 או 90 דקות."
   }
 }
