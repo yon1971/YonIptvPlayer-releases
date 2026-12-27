@@ -1,10 +1,10 @@
 {
   "android": {
-    "version": "1.8.0",
-    "code": 40,
+    "version": "1.8.1",
+    "code": 41,
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer-Android.apk",
-    "notes": "New: Send problem report. When a channel fails, or after a crash or a freeze, a button saves what happened so it can be fixed. It is also in Settings, under Problem report. On a TV, the report goes to your account and you can open it on your phone or computer. Provider logins and links are left out.",
-    "notes_he": "חדש: שליחת דיווח על תקלה. כשערוץ נכשל, או אחרי קריסה או תקיעה, כפתור שומר את מה שקרה כדי שאפשר יהיה לתקן. הכפתור נמצא גם בהגדרות, תחת דיווח על תקלה. בטלוויזיה הדיווח נשמר בחשבון שלך ואפשר לפתוח אותו בטלפון או במחשב. פרטי ההתחברות לספק והקישורים לא נכללים בדיווח."
+    "notes": "On TV, the Back button now removes the player's options from the screen right away, and the channel or movie keeps playing. Press Back again to leave.",
+    "notes_he": "בטלוויזיה, כפתור החזרה מסיר עכשיו מיד את האפשרויות של הנגן מהמסך, והערוץ או הסרט ממשיכים לפעול. לחיצה נוספת על חזרה יוצאת מהנגן."
   },
   "windows": {
     "version": "1.8.0",
