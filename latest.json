@@ -1,15 +1,15 @@
 {
   "android": {
-    "version": "1.9.0",
-    "code": 43,
+    "version": "1.10.0",
+    "code": 44,
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer-Android.apk",
-    "notes": "The app now returns to what you were watching. Leave during a past show, a movie or an episode, and it opens there again where you stopped. Live channels open live. You can turn this off in Settings, under Playback.",
-    "notes_he": "האפליקציה חוזרת עכשיו למה שצפית בו. אם יצאת באמצע תוכנית קודמת, סרט או פרק, היא נפתחת שוב במקום שבו עצרת. ערוצים בשידור חי נפתחים בשידור חי. אפשר לכבות את זה בהגדרות, תחת ניגון."
+    "notes": "New: the update history. See every version with what was added or changed in it, in Settings, under Updates.",
+    "notes_he": "חדש: היסטוריית עדכונים. כל הגרסאות, עם מה שנוסף או השתנה בכל אחת, בהגדרות, תחת עדכונים."
   },
   "windows": {
-    "version": "1.9.0",
+    "version": "1.10.0",
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer.exe",
-    "notes": "The app now returns to what you were watching. Leave during a past show, a movie or an episode, and it opens there again where you stopped. Live channels open live. You can turn this off in Settings, under Playback.",
-    "notes_he": "האפליקציה חוזרת עכשיו למה שצפית בו. אם יצאת באמצע תוכנית קודמת, סרט או פרק, היא נפתחת שוב במקום שבו עצרת. ערוצים בשידור חי נפתחים בשידור חי. אפשר לכבות את זה בהגדרות, תחת ניגון."
+    "notes": "New: the update history. See every version with what was added or changed in it, in Settings, under Updates.",
+    "notes_he": "חדש: היסטוריית עדכונים. כל הגרסאות, עם מה שנוסף או השתנה בכל אחת, בהגדרות, תחת עדכונים."
   }
 }
