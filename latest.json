@@ -1,15 +1,15 @@
 {
   "android": {
-    "version": "1.8.1",
-    "code": 41,
+    "version": "1.8.2",
+    "code": 42,
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer-Android.apk",
-    "notes": "On TV, the Back button now removes the player's options from the screen right away, and the channel or movie keeps playing. Press Back again to leave.",
-    "notes_he": "בטלוויזיה, כפתור החזרה מסיר עכשיו מיד את האפשרויות של הנגן מהמסך, והערוץ או הסרט ממשיכים לפעול. לחיצה נוספת על חזרה יוצאת מהנגן."
+    "notes": "The time bar now jumps 10 seconds back or forward instead of 30, in past shows and movies. On channels that only open past shows at whole minutes, a jump goes to the nearest whole minute in that direction.",
+    "notes_he": "סרגל הזמן קופץ עכשיו 10 שניות אחורה או קדימה במקום 30, בתוכניות קודמות ובסרטים. בערוצים שפותחים תוכניות קודמות רק בדקות שלמות, הקפיצה היא לדקה השלמה הקרובה באותו כיוון."
   },
   "windows": {
-    "version": "1.8.0",
+    "version": "1.8.2",
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer.exe",
-    "notes": "New: Send problem report. When a channel fails, or after a crash or a freeze, a button saves what happened to a file in Downloads so it can be fixed. It is also in Settings, under Problem report. Provider logins and links are left out.",
-    "notes_he": "חדש: שליחת דיווח על תקלה. כשערוץ נכשל, או אחרי קריסה או תקיעה, כפתור שומר את מה שקרה בקובץ בתיקיית ההורדות כדי שאפשר יהיה לתקן. הכפתור נמצא גם בהגדרות, תחת דיווח על תקלה. פרטי ההתחברות לספק והקישורים לא נכללים בדיווח."
+    "notes": "The time bar now jumps 10 seconds back or forward instead of 30, in past shows and movies. On channels that only open past shows at whole minutes, a jump goes to the nearest whole minute in that direction.",
+    "notes_he": "סרגל הזמן קופץ עכשיו 10 שניות אחורה או קדימה במקום 30, בתוכניות קודמות ובסרטים. בערוצים שפותחים תוכניות קודמות רק בדקות שלמות, הקפיצה היא לדקה השלמה הקרובה באותו כיוון."
   }
 }
