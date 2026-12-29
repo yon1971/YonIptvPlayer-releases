@@ -1,10 +1,10 @@
 {
   "android": {
-    "version": "1.11.0",
-    "code": 45,
+    "version": "1.12.0",
+    "code": 46,
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer-Android.apk",
-    "notes": "New on phones: tap the picture for see-through buttons that jump 10 seconds back or forward.",
-    "notes_he": "חדש בטלפון: הקשה על התמונה מציגה כפתורים שקופים למחצה שקופצים 10 שניות אחורה או קדימה."
+    "notes": "New on phones: the \"Cast to TV\" button in the player shows what you watch on a TV with Chromecast or Google TV. Subtitles don't appear on the TV.",
+    "notes_he": "חדש בטלפון: הכפתור \"שידור לטלוויזיה\" בנגן מעביר את הצפייה לטלוויזיה עם Chromecast או Google TV. כתוביות לא מופיעות בטלוויזיה."
   },
   "windows": {
     "version": "1.10.0",
