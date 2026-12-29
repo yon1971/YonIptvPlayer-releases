@@ -1,10 +1,10 @@
 {
   "android": {
-    "version": "1.10.0",
-    "code": 44,
+    "version": "1.11.0",
+    "code": 45,
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer-Android.apk",
-    "notes": "New: the update history. See every version with what was added or changed in it, in Settings, under Updates.",
-    "notes_he": "חדש: היסטוריית עדכונים. כל הגרסאות, עם מה שנוסף או השתנה בכל אחת, בהגדרות, תחת עדכונים."
+    "notes": "New on phones: tap the picture for see-through buttons that jump 10 seconds back or forward.",
+    "notes_he": "חדש בטלפון: הקשה על התמונה מציגה כפתורים שקופים למחצה שקופצים 10 שניות אחורה או קדימה."
   },
   "windows": {
     "version": "1.10.0",
