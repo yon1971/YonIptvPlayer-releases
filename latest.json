@@ -1,10 +1,10 @@
 {
   "android": {
-    "version": "1.12.1",
-    "code": 47,
+    "version": "1.12.2",
+    "code": 48,
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer-Android.apk",
-    "notes": "\"Cast to TV\" now also finds TVs without Chromecast that support DLNA, such as many Hisense, Samsung and LG TVs. If your TV isn't found, the same list has a button to mirror the phone's screen, which also shows subtitles.",
-    "notes_he": "\"שידור לטלוויזיה\" מוצא עכשיו גם טלוויזיות בלי Chromecast שתומכות ב-DLNA, כמו הרבה טלוויזיות של Hisense, Samsung ו-LG. אם הטלוויזיה לא נמצאת, באותה רשימה יש כפתור לשיקוף מסך הטלפון, שמציג גם כתוביות."
+    "notes": "Cast to TV: smoother picture on TVs without Chromecast, such as many Hisense, Samsung and LG TVs. The TV starts a few seconds later.",
+    "notes_he": "שידור לטלוויזיה: תמונה חלקה יותר בטלוויזיות בלי Chromecast, כמו הרבה טלוויזיות של Hisense, Samsung ו-LG. הטלוויזיה מתחילה לנגן כמה שניות מאוחר יותר."
   },
   "windows": {
     "version": "1.10.0",
