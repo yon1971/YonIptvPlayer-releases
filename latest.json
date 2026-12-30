@@ -1,10 +1,10 @@
 {
   "android": {
-    "version": "1.12.4",
-    "code": 50,
+    "version": "1.12.5",
+    "code": 51,
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer-Android.apk",
-    "notes": "Cast to TV: a fix for sound that broke up after several minutes on TVs without Chromecast.",
-    "notes_he": "שידור לטלוויזיה: תיקון לצליל שנקטע אחרי כמה דקות בטלוויזיות בלי Chromecast."
+    "notes": "Cast to TV: the TV's sound now gets a fresh start every few minutes, against stuttering on TVs without Chromecast.",
+    "notes_he": "שידור לטלוויזיה: הצליל בטלוויזיה מתחדש עכשיו כל כמה דקות, נגד קטיעות בטלוויזיות בלי Chromecast."
   },
   "windows": {
     "version": "1.10.0",
