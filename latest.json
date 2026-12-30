@@ -1,10 +1,10 @@
 {
   "android": {
-    "version": "1.12.2",
-    "code": 48,
+    "version": "1.12.3",
+    "code": 49,
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer-Android.apk",
-    "notes": "Cast to TV: smoother picture on TVs without Chromecast, such as many Hisense, Samsung and LG TVs. The TV starts a few seconds later.",
-    "notes_he": "שידור לטלוויזיה: תמונה חלקה יותר בטלוויזיות בלי Chromecast, כמו הרבה טלוויזיות של Hisense, Samsung ו-LG. הטלוויזיה מתחילה לנגן כמה שניות מאוחר יותר."
+    "notes": "Cast to TV: the sound should no longer break up when a channel switches to ads and back, on TVs without Chromecast.",
+    "notes_he": "שידור לטלוויזיה: הצליל לא אמור להיקטע יותר כשערוץ עובר לפרסומות וחוזר, בטלוויזיות בלי Chromecast."
   },
   "windows": {
     "version": "1.10.0",
