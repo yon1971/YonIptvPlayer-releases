@@ -1,10 +1,10 @@
 {
   "android": {
-    "version": "1.12.0",
-    "code": 46,
+    "version": "1.12.1",
+    "code": 47,
     "url": "https://raw.githubusercontent.com/yon1971/YonIptvPlayer-releases/main/YonIptvPlayer-Android.apk",
-    "notes": "New on phones: the \"Cast to TV\" button in the player shows what you watch on a TV with Chromecast or Google TV. Subtitles don't appear on the TV.",
-    "notes_he": "חדש בטלפון: הכפתור \"שידור לטלוויזיה\" בנגן מעביר את הצפייה לטלוויזיה עם Chromecast או Google TV. כתוביות לא מופיעות בטלוויזיה."
+    "notes": "\"Cast to TV\" now also finds TVs without Chromecast that support DLNA, such as many Hisense, Samsung and LG TVs. If your TV isn't found, the same list has a button to mirror the phone's screen, which also shows subtitles.",
+    "notes_he": "\"שידור לטלוויזיה\" מוצא עכשיו גם טלוויזיות בלי Chromecast שתומכות ב-DLNA, כמו הרבה טלוויזיות של Hisense, Samsung ו-LG. אם הטלוויזיה לא נמצאת, באותה רשימה יש כפתור לשיקוף מסך הטלפון, שמציג גם כתוביות."
   },
   "windows": {
     "version": "1.10.0",
